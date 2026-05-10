@@ -1,0 +1,6 @@
+@backendd.API_HostAddress = http://localhost:5037
+
+GET {{backendd.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
